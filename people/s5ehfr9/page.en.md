@@ -28,7 +28,7 @@ Her avatar comes from [a game she developed](https://github.com/DSLapatura/FP/re
 "I don't even know how much longer I can hold on for...",
 "I probably never had any good impact on anything or anyone \nonly bad ones",
 "I guess I won't leave anything useful at all",
-"I'm too dumb to do anything"
+"I'm too dumb to do anything",
 "Wish I were cat :3",
 ]}/>
 
